@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://bmq16to66eljj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p0ybc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_psm7c"]
+
+[node name="Board" type="StaticBody2D"]
+
+[node name="Up_wall" type="CollisionShape2D" parent="."]
+position = Vector2(579, -8)
+scale = Vector2(59, 1)
+shape = SubResource("RectangleShape2D_p0ybc")
+
+[node name="Down_wall" type="CollisionShape2D" parent="."]
+position = Vector2(579, 656)
+scale = Vector2(58, 1)
+shape = SubResource("RectangleShape2D_psm7c")

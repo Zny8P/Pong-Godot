@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://cmapchxys4ngf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6fexl"]
+
+[node name="RIght_wall" type="Area2D"]
+
+[node name="hitbox_right_wall" type="CollisionShape2D" parent="."]
+position = Vector2(1161, 323)
+scale = Vector2(1, 33)
+shape = SubResource("RectangleShape2D_6fexl")

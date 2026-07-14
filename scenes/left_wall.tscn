@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://bdcaf6tnhty3p"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tybmq"]
+
+[node name="Left_wall" type="Area2D"]
+
+[node name="hitbox_left_wall" type="CollisionShape2D" parent="."]
+position = Vector2(-8, 323)
+scale = Vector2(1, 33)
+shape = SubResource("RectangleShape2D_tybmq")
